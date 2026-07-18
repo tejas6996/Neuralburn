@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. Compose paints the real UI; this only governs the
+         window background and system bars before Compose takes over. -->
+    <style name="Theme.NeuralBurn" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/nb_base</item>
+        <item name="android:navigationBarColor">@color/nb_base</item>
+        <item name="android:windowBackground">@color/nb_base</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Splash screen theme using the AndroidX SplashScreen API. -->
+    <style name="Theme.NeuralBurn.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/nb_base</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.NeuralBurn</item>
+    </style>
+</resources>

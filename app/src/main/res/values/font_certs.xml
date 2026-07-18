@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Certificate set required by the Google Fonts downloadable-fonts provider.
+
+    ⚠️  PLACEHOLDER VALUES.  The two base64 blobs below are NOT the real Google
+    Play Services font certificates — they are stubs so the project compiles.
+
+    Before downloadable fonts will actually resolve at runtime you MUST replace
+    them with the official certs. Get them from the AndroidX sample:
+      https://github.com/android/user-interface-samples/blob/main/DownloadableFonts/app/src/main/res/values/font_certs.xml
+
+    The app degrades gracefully without them: GoogleFont(...) is built with a
+    system-font fallback (see core/ui/theme/Type.kt), so headings/body simply
+    render in the bundled sans-serif until valid certs are supplied.
+-->
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>REPLACE_WITH_OFFICIAL_GOOGLE_FONTS_DEV_CERT</item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>REPLACE_WITH_OFFICIAL_GOOGLE_FONTS_PROD_CERT</item>
+    </string-array>
+</resources>

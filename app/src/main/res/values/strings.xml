@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NeuralBurn</string>
+    <string name="tagline">Train your brain. Break your streak.</string>
+
+    <!-- Downloadable Google Fonts provider authority/package -->
+    <string name="google_fonts_provider_authority" translatable="false">com.google.android.gms.fonts</string>
+    <string name="google_fonts_provider_package" translatable="false">com.google.android.gms</string>
+</resources>

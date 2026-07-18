@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette (mirrors core/ui/theme/Color.kt) -->
+    <color name="nb_base">#FF0A0E1A</color>
+    <color name="nb_surface">#FF141929</color>
+    <color name="nb_cyan">#FF00F5FF</color>
+    <color name="nb_white">#FFFFFFFF</color>
+    <color name="ic_launcher_background">#FF0A0E1A</color>
+</resources>
